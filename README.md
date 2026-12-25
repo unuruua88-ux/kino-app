@@ -8,7 +8,19 @@ Next.js, Tailwind, Firebase (Auth, Firestore, Storage) ашигласан кин
 | member (гишүүн) | Дээрх бүгд + видео үзэх |
 | admin (админ) | Кино нэмэх, засах, устгах, нийтлэх, гишүүнчлэл зөвшөөрөх |
 
-## Firebase холбох (нэг удаа)
+## Картгүйгээр ажиллуулах (Firebase Emulator)
+
+```bash
+node dev-local.mjs
+```
+
+- Апп: http://localhost:9002
+- Локал Firebase консол: http://localhost:4000
+- Унтраах: `Ctrl+C`. Өгөгдөл `emulator-data/` хавтсанд хадгалагдана.
+
+Хажуугийн `../firebase-emulator/` хавтсанд Java болон firebase-tools байх ёстой. Жинхэнэ Firebase-д юу ч бичигдэхгүй.
+
+## Жинхэнэ Firebase холбох (нэг удаа)
 
 1. https://console.firebase.google.com → **Create a project** (жишээ нь `kino-web`).
 2. **Authentication** → Get started → Sign-in method → **Email/Password** → Enable.
@@ -18,7 +30,7 @@ Next.js, Tailwind, Firebase (Auth, Firestore, Storage) ашигласан кин
 6. `.env.example`-ийг `.env.local` нэрээр хуулж, утгуудаа бөглөнө.
 7. Rules байршуулах: `firestore.rules` файлын агуулгыг Firestore → Rules дээр, `storage.rules`-ийг Storage → Rules дээр буулгаад **Publish** дарна. Storage rules нь Firestore уншдаг тул зөвшөөрөл асуувал зөвшөөрнө.
 
-## Ажиллуулах
+## Жинхэнэ Firebase-тэй ажиллуулах
 
 ```bash
 npm install

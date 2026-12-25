@@ -44,3 +44,5 @@ next-env.d.ts
 !.env.example
 .firebase/
 *-debug.log
+emulator-data/
+firebase-export-*/
